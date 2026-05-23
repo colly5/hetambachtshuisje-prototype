@@ -22,6 +22,34 @@ npx serve .
 
 Then visit `http://localhost:3000`.
 
+## Share online (GitHub Pages)
+
+Your dad can open a normal website link — no GitHub account needed.
+
+### One-time setup
+
+1. Create a **public** repo on GitHub: [github.com/new](https://github.com/new)  
+   - Name: `hetambachtshuisje-prototype`  
+   - Leave “Add a README” **unchecked** (you already have one locally)
+
+2. Push this project (replace `YOUR_USERNAME`):
+
+```powershell
+cd c:\Users\colin\Projects\hetambachtshuisje-prototype\hetambachtshuisje-prototype
+git remote add origin https://github.com/YOUR_USERNAME/hetambachtshuisje-prototype.git
+git push -u origin main
+```
+
+3. On GitHub: **Settings → Pages → Build and deployment**  
+   - Source: **GitHub Actions** (not “Deploy from branch”)
+
+4. After the first push, the **Deploy to GitHub Pages** workflow runs (~1 min).  
+   The live URL will be:
+
+   `https://YOUR_USERNAME.github.io/hetambachtshuisje-prototype/`
+
+Send that link to your dad. Every `git push` updates the site automatically.
+
 ## Notes
 
 - Uses original site content, logo, and photos via their public URLs
